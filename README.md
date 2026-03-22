@@ -20,7 +20,7 @@ Here the required keys are manifest_version, name and version.
 | 128  | This size is for installation and chrome web store |
 - Content Script: These live in an isolate world so that it doesn't interfere with the host page or other extensions.
 ```
-"content_scripts": {
+"content_scripts":[ {
         "js": [
             "scripts/content.js"
         ],
@@ -28,6 +28,6 @@ Here the required keys are manifest_version, name and version.
             "https://developer.chrome.com/docs/extensions/*",
             "https://developer.chrome.com/docs/webstore/*"
         ]
-    }
+    }]
 Here, js is for scripts and matches is for webpages where it can inject the scripts.
 ```
